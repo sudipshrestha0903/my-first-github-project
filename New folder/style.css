@@ -1,0 +1,34 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    color: #fff;
+    
+}
+
+html,body{
+    height: 100%;
+    width:100%;
+    background-color: #111;
+    color:white;
+
+}
+#main{
+    height:100% ;
+    width: 100%;
+    background-color: #111;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   background-color: url("arrow.jpg");
+}
+h1{
+    font-size: 150px;
+    font-family: Verdana;
+ overflow: hidden;
+
+
+}
+h1 span {
+    display: inline-block;
+}
